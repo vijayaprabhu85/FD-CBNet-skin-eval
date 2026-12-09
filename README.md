@@ -2,7 +2,7 @@
 
 Code, configurations, per-run results and analysis scripts for the paper
 
-> ⟦Revanth Babu S⟧. *Frequency-routed concept learning for robust and fair skin lesion classification: A multi-dataset evaluation.* Submitted to *Computers in Biology and Medicine*, 2026.
+> Revanth Babu S. *Frequency-routed concept learning for robust and fair skin lesion classification: A multi-dataset evaluation.* Submitted to *Computers in Biology and Medicine*, 2026.
 
 The study evaluates concept bottleneck models (CBMs) and a frequency-routed CBM (**FD-CBNet**) against seven standard
 classifiers and a frozen dermatology foundation model (MONET) under two leakage-controlled, external-testing protocols:
