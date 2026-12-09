@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "Frequency-routed concept learning for robust and fair skin lesion classification: A multi-dataset evaluation (code and results)"
+authors:
+  - family-names: "⟦⟦Revanth Babu S⟧
+license: MIT
+repository-code: "https://github.com/⟦your-username⟧/FD-CBNet-skin-eval"

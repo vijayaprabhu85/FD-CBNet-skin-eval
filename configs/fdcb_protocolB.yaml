@@ -1,0 +1,50 @@
+# FD-CBNet, Protocol B: Fitzpatrick17k (+SkinCon concepts) -> DDI, stratified by Fitzpatrick skin type
+protocol: B
+seed: 42
+device: cuda
+data:
+  fitzpatrick17k: data/fitzpatrick17k
+  skincon_fitz: data/skincon/annotations_fitzpatrick_full.csv
+  skincon_ddi: data/skincon/annotations_ddi.csv
+  ddi: data/ddi
+  skincon_min_count: 50
+  image_size: 224
+  val_split: 0.15
+  test_split: 0.15
+  num_workers: 4
+  concept_batch_frac: 0.25
+model:
+  backbone: convnext_tiny
+  pretrained: true
+  wavelet_levels: 2
+  use_wavelet: true
+  use_cbam: true
+  transformer_dim: 384
+  transformer_layers: 2
+  transformer_heads: 8
+  dropout: 0.3
+  residual_dim: 16
+  routing: prior
+train:
+  epochs: 40
+  batch_size: 32
+  lr: 0.0003
+  backbone_lr_mult: 0.1
+  weight_decay: 0.05
+  warmup_epochs: 3
+  amp: true
+  early_stop_patience: 10
+loss:
+  focal_gamma: 2.0
+  concept_weight: 1.0
+augment:
+  hflip: 0.5
+  vflip: 0.5
+  rotate90: 0.5
+  color_jitter: 0.3
+  shift_scale_rotate: 0.5
+  coarse_dropout: 0.2
+  hair_augment: 0.15
+output:
+  dir: outputs
+

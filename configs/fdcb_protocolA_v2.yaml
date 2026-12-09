@@ -1,0 +1,55 @@
+# FD-CBNet, Protocol A: dermoscopic source -> unseen dermoscopic/smartphone targets
+protocol: A
+seed: 42
+device: cuda
+
+data:
+  isic2019: data/isic2019        # images/ + ISIC_2019_Training_GroundTruth.csv (+ _Metadata.csv for lesion_id)
+  derm7pt: data/derm7pt          # images/ + meta/{meta,train_indexes,valid_indexes,test_indexes}.csv
+  ph2: data/ph2                  # images/ + labels csv (external only)
+  pad_ufes20: data/pad_ufes20    # images/ + metadata.csv (external only)
+  image_size: 224                # must be divisible by 2^wavelet_levels
+  val_split: 0.15
+  test_split: 0.15
+  num_workers: 4
+  concept_batch_frac: 0.10
+
+model:
+  backbone: convnext_tiny
+  pretrained: true
+  wavelet_levels: 2
+  use_wavelet: true
+  use_cbam: true
+  transformer_dim: 384
+  transformer_layers: 2
+  transformer_heads: 8
+  dropout: 0.3
+  residual_dim: 16
+  routing: prior                 # prior | swap | shared
+
+train:
+  epochs: 40
+  batch_size: 32
+  lr: 3.0e-4
+  backbone_lr_mult: 0.33
+  weight_decay: 0.05
+  warmup_epochs: 3
+  amp: true
+  early_stop_patience: 10
+
+loss:
+  focal_gamma: 0.0            # 0 = plain weighted cross-entropy
+  class_weight_power: 0.5        # sqrt-inverse class weights
+  concept_weight: 1.0
+
+augment:
+  hflip: 0.5
+  vflip: 0.5
+  rotate90: 0.5
+  color_jitter: 0.3
+  shift_scale_rotate: 0.5
+  coarse_dropout: 0.2
+  hair_augment: 0.15
+
+output:
+  dir: outputs

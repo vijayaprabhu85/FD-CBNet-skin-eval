@@ -1,0 +1,8 @@
+v2_fdcb_A_s42_best.pt: 15.07 ± 1.32 ms/image (batch 1, 200 runs after 20 warm-up, Tesla T4)
+v2_base_convnext_tiny_A_s42_best.pt: 6.34 ± 0.49 ms/image (batch 1, 200 runs after 20 warm-up, Tesla T4)
+v2_base_densenet121_A_s42_best.pt: 16.11 ± 1.45 ms/image (batch 1, 200 runs after 20 warm-up, Tesla T4)
+v2_base_efficientnet_b3_A_s42_best.pt: 13.10 ± 0.53 ms/image (batch 1, 200 runs after 20 warm-up, Tesla T4)
+v2_base_hybrid_A_s42_best.pt: 7.70 ± 0.43 ms/image (batch 1, 200 runs after 20 warm-up, Tesla T4)
+v2_base_resnet50_A_s42_best.pt: 6.37 ± 0.31 ms/image (batch 1, 200 runs after 20 warm-up, Tesla T4)
+v2_base_swin_tiny_patch4_window7_224_A_s42_best.pt: 11.38 ± 0.44 ms/image (batch 1, 200 runs after 20 warm-up, Tesla T4)
+v2_base_vit_base_patch16_224_A_s42_best.pt: 15.25 ± 0.24 ms/image (batch 1, 200 runs after 20 warm-up, Tesla T4)

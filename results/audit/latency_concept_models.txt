@@ -1,0 +1,4 @@
+FD-CBNet: 16.72 ± 3.45 ms/image (batch 1, 200 runs after 20 warm-up, Tesla T4)
+CBM: 17.84 ± 5.16 ms/image (batch 1, 200 runs after 20 warm-up, Tesla T4)
+FD-CBNet-iso: 17.58 ± 5.30 ms/image (batch 1, 200 runs after 20 warm-up, Tesla T4)
+FD-CBNet-320: 22.38 ± 3.47 ms/image (batch 1, 200 runs after 20 warm-up, Tesla T4)

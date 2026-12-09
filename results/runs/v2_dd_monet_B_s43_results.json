@@ -1,0 +1,193 @@
+{
+  "tag": "v2_dd_monet_B_s43",
+  "foundation_model": "chanwkim/monet",
+  "probe_C": 3,
+  "temperature": 0.7043819877592605,
+  "beta": 0.1,
+  "parameters": 303179776,
+  "concepts": [
+    "Papule",
+    "Plaque",
+    "Pustule",
+    "Bulla",
+    "Patch",
+    "Nodule",
+    "Ulcer",
+    "Crust",
+    "Erosion",
+    "Atrophy",
+    "Exudate",
+    "Telangiectasia",
+    "Scale",
+    "Scar",
+    "Friable",
+    "Dome-shaped",
+    "Brown(Hyperpigmentation)",
+    "White(Hypopigmentation)",
+    "Purple",
+    "Yellow",
+    "Black",
+    "Erythema"
+  ],
+  "bands": [
+    "low",
+    "low",
+    "low",
+    "low",
+    "low",
+    "low",
+    "high",
+    "high",
+    "high",
+    "high",
+    "high",
+    "high",
+    "high",
+    "high",
+    "high",
+    "low",
+    "low",
+    "low",
+    "low",
+    "low",
+    "low",
+    "low"
+  ],
+  "sets": {
+    "internal_test": {
+      "n": 582,
+      "accuracy": 0.9192439862542955,
+      "balanced_accuracy": 0.8860759493670887,
+      "macro_precision": 0.8587128155797956,
+      "macro_recall": 0.8860759493670887,
+      "macro_f1": 0.8713957282356757,
+      "weighted_f1": 0.9207266083337455,
+      "kappa": 0.7429376938257682,
+      "auc": 0.9585872792623847,
+      "f1_non_malignant": 0.9498399146211313,
+      "recall_non_malignant": 0.9388185654008439,
+      "f1_malignant": 0.7929515418502202,
+      "recall_malignant": 0.8333333333333334,
+      "ece_raw": 0.05491519138165765,
+      "ece_ts": 0.02975579143799455,
+      "aurc_msp": 0.015158779533186208,
+      "aurc_concept": 0.015469054637811354,
+      "risk80_msp": 0.027896995708154508,
+      "risk80_concept": 0.027896995708154508,
+      "concept_auc": {
+        "Papule": 0.8365058670143416,
+        "Plaque": 0.8907103825136612,
+        "Pustule": 1.0,
+        "Bulla": 0.975609756097561,
+        "Patch": 0.9669421487603306,
+        "Nodule": 0.9316239316239316,
+        "Ulcer": 0.8677685950413223,
+        "Crust": 0.8668831168831169,
+        "Erosion": 0.7359649122807017,
+        "Atrophy": 0.73125,
+        "Exudate": 0.7909604519774012,
+        "Telangiectasia": 0.9152542372881356,
+        "Scale": 0.6735353535353535,
+        "Scar": 0.880672268907563,
+        "Friable": 0.8991596638655462,
+        "Dome-shaped": 0.805959805959806,
+        "Brown(Hyperpigmentation)": 0.9109609168380841,
+        "White(Hypopigmentation)": 0.7463617463617463,
+        "Purple": 0.90633608815427,
+        "Yellow": 1.0,
+        "Black": 1.0,
+        "Erythema": 0.9113428943937418
+      },
+      "concept_auc_mean": 0.8747182789771188,
+      "subgroups": {
+        "I-II": {
+          "n": 128,
+          "balanced_accuracy": 0.876207729468599,
+          "ece": 0.06463179364800452,
+          "sensitivity": 0.8611111111111112,
+          "auc": 0.946256038647343
+        },
+        "III-IV": {
+          "n": 309,
+          "balanced_accuracy": 0.8932783018867925,
+          "ece": 0.04668149265270788,
+          "sensitivity": 0.8490566037735849,
+          "auc": 0.960495283018868
+        },
+        "V-VI": {
+          "n": 126,
+          "balanced_accuracy": 0.890990990990991,
+          "ece": 0.041100898432353206,
+          "sensitivity": 0.8,
+          "auc": 0.9705705705705705
+        },
+        "summary": {
+          "worst_balanced_accuracy": 0.876207729468599,
+          "gap_balanced_accuracy": 0.01707057241819343,
+          "worst_sensitivity": 0.8,
+          "gap_sensitivity": 0.061111111111111116,
+          "worst_auc": 0.946256038647343,
+          "gap_auc": 0.024314531923227523,
+          "gap_ece": 0.023530895215651312
+        }
+      }
+    },
+    "ddi": {
+      "n": 656,
+      "label_space": [
+        "non_malignant",
+        "malignant"
+      ],
+      "accuracy": 0.4817073170731707,
+      "balanced_accuracy": 0.5321155121480677,
+      "macro_precision": 0.5255852376972806,
+      "macro_recall": 0.5321155121480677,
+      "macro_f1": 0.4698763108106824,
+      "weighted_f1": 0.5077838206721248,
+      "kappa": 0.04558953160971191,
+      "auc": 0.5418821969011876,
+      "f1_non_malignant": 0.5490716180371353,
+      "recall_non_malignant": 0.4268041237113402,
+      "f1_malignant": 0.3906810035842294,
+      "recall_malignant": 0.6374269005847953,
+      "ece_raw": 0.28163083851700876,
+      "ece_ts": 0.33449568608548585,
+      "aurc_msp": 0.5401914397717137,
+      "aurc_concept": 0.5277771721908056,
+      "risk80_msp": 0.5257142857142857,
+      "risk80_concept": 0.5276190476190477,
+      "subgroups": {
+        "I-II": {
+          "n": 208,
+          "balanced_accuracy": 0.5442176870748299,
+          "ece": 0.3922360665523089,
+          "sensitivity": 0.7551020408163265,
+          "auc": 0.5734822230779104
+        },
+        "III-IV": {
+          "n": 241,
+          "balanced_accuracy": 0.5677698656740573,
+          "ece": 0.33389540134129186,
+          "sensitivity": 0.7702702702702703,
+          "auc": 0.5830231429033824
+        },
+        "V-VI": {
+          "n": 207,
+          "balanced_accuracy": 0.44870283018867924,
+          "ece": 0.28417695950770727,
+          "sensitivity": 0.3125,
+          "auc": 0.4114255765199161
+        },
+        "summary": {
+          "worst_balanced_accuracy": 0.44870283018867924,
+          "gap_balanced_accuracy": 0.11906703548537806,
+          "worst_sensitivity": 0.3125,
+          "gap_sensitivity": 0.4577702702702703,
+          "worst_auc": 0.4114255765199161,
+          "gap_auc": 0.1715975663834663,
+          "gap_ece": 0.10805910704460164
+        }
+      }
+    }
+  }
+}

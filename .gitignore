@@ -1,0 +1,12 @@
+data/*
+!data/README.md
+outputs/
+*.pt
+*.pth
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# DDI is under a research-use agreement: never upload DDI-derived files
+results/predictions/*_ddi_pred.npz
+*.zip

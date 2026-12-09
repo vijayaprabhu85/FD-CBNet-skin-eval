@@ -1,0 +1,85 @@
+{
+  "min_corr": 0.95,
+  "candidates": {
+    "hamming<=0": 125,
+    "hamming<=2": 480,
+    "hamming<=4": 1983,
+    "hamming<=6": 7947
+  },
+  "verified": 3411,
+  "verified_by_set": [
+    {
+      "set_i": "ddi",
+      "set_j": "ddi",
+      "n": 4
+    },
+    {
+      "set_i": "derm7pt_trainval",
+      "set_j": "derm7pt_trainval",
+      "n": 1
+    },
+    {
+      "set_i": "fitzpatrick17k",
+      "set_j": "fitzpatrick17k",
+      "n": 4
+    },
+    {
+      "set_i": "isic2019",
+      "set_j": "derm7pt_trainval",
+      "n": 3
+    },
+    {
+      "set_i": "isic2019",
+      "set_j": "isic2019",
+      "n": 3383
+    },
+    {
+      "set_i": "pad_ufes20",
+      "set_j": "pad_ufes20",
+      "n": 16
+    }
+  ],
+  "corr_quantiles_candidates": {
+    "0.1": 0.6750399589538574,
+    "0.5": 0.9266068935394287,
+    "0.9": 0.9920329689979553
+  },
+  "external_with_verified_dup_in_source": {
+    "derm7pt_test": {
+      "n_dup": 0,
+      "n": 395
+    },
+    "ph2": {
+      "n_dup": 0,
+      "n": 200
+    },
+    "pad_ufes20": {
+      "n_dup": 0,
+      "n": 2298
+    },
+    "ddi": {
+      "n_dup": 0,
+      "n": 656
+    }
+  },
+  "external_dup_indices": {
+    "derm7pt_test": [],
+    "ph2": [],
+    "pad_ufes20": [],
+    "ddi": []
+  },
+  "internal_cross_split": {
+    "isic2019_s42": {
+      "test_with_verified_dup_in_trainval": 234,
+      "test_n": 3890
+    },
+    "isic2019_s43": {
+      "test_with_verified_dup_in_trainval": 200,
+      "test_n": 3762
+    },
+    "isic2019_s44": {
+      "test_with_verified_dup_in_trainval": 207,
+      "test_n": 3837
+    }
+  }
+}
